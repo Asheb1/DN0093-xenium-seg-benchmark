@@ -1,0 +1,4 @@
+method,total_cells,pct_tx_assigned,median_tx_per_cell,notes
+Price Lab Paper Avg (per sample),88085,,,"Gabriel et al., SPARC 520 (~2,071 neurons/sample avg)"
+Xenium Default (qv >= 20),90817,72.5,330.0,Matches paper ~88k/sample baseline
+"Old Baysor (prior=0.25, scale=-1.0, Wang QC)",524,,,Severe over-splitting on dense DAPI
